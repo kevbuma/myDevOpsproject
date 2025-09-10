@@ -1,0 +1,16 @@
+# Ignore python files
+*.pyc
+--pycache--/
+
+# Ignore logs
+*.log
+
+#Ignore system files
+.Ds_store
+Thumbs.db
+
+# Ignore environment files
+.env
+
+# Ignore node_modules (if using Node.js)
+modules/
